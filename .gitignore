@@ -1,0 +1,6 @@
+/quil-ml
+/quil-ml.new
+/build.log
+*.fasl
+*~
+.DS_Store
